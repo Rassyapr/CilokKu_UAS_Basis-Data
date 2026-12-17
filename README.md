@@ -53,13 +53,17 @@ CilokKu_uas_basisdata/
     └── run_all.sql
 ```
 Contributors & Course Information
-Mata Kuliah : INF209 — Basis Data
+Mata Kuliah : INF209 - Basis Data
 Institusi : Program Studi Informatika, Universitas Pembangunan Jaya
 
 Nama                  : Rassya Pratama Ramadhan
+
 NIM                   : 2025071021
+
 Pembagian Tugas Utama : Perancangan basis data, implementasi DDL/DML/query/PL-SQL, dokumentasi, Desain D01-D09, DDL/DML, transaksi/view, pengujian, atau laporan teknis serta pengujian proyek CilokKu
 
 Nama                  : Fatih Arsa Bayanaka
+
 NIM                   : 2025071024
+
 Pembagian Tugas Utama : Desain D01-D09, DDL/DML, transaksi/view, pengujian, atau laporan teknis
