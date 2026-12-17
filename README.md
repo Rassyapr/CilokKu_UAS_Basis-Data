@@ -1,7 +1,7 @@
 # CilokKu
 
 ## Overview
-**CilokKu** adalah proyek basis data relasional pada **Oracle AI Database** *(sesuaikan versi/PDB/skema, misalnya `FREEPDB1`, skema `CILOKKU_DB`)* untuk mengelola operasional bisnis dan pencatatan data pada sistem **CilokKu**. Ruang lingkup implementasi mencakup perancangan model data ternormalisasi (3NF), definisi struktur tabel dan *constraint* integritas data, pengisian data awal (*seed data*), kueri analisis bisnis, pengendalian transaksi (`COMMIT`, `ROLLBACK`, `SAVEPOINT`), *view*, otomasi PL/SQL (*trigger*, *stored procedure*, *function*, atau *cursor*), optimasi kinerja kueri menggunakan *index*, audit keamanan/hak akses, serta pengujian dan dokumentasi sistem menyeluruh.
+**CilokKu** adalah proyek basis data relasional pada Oracle *(sesuaikan versi/PDB/skema, misalnya `FREEPDB1`, skema `CILOKKU_DB`)* untuk mengelola operasional bisnis dan pencatatan data pada sistem **CilokKu**. Ruang lingkup implementasi mencakup perancangan model data ternormalisasi (3NF), definisi struktur tabel dan *constraint* integritas data, pengisian data awal (*seed data*), kueri analisis bisnis, pengendalian transaksi (`COMMIT`, `ROLLBACK`, `SAVEPOINT`), *view*, otomasi PL/SQL (*trigger*, *stored procedure*, *function*, atau *cursor*), optimasi kinerja kueri menggunakan *index*, audit keamanan/hak akses, serta pengujian dan dokumentasi sistem menyeluruh.
 
 ## Project Status
 Seluruh komponen perancangan, implementasi skrip SQL, pengujian, dokumentasi teknis, dan bukti tangkapan layar disusun secara terstruktur:
